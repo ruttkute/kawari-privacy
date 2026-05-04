@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kawari — Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      background: #fff;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+    .updated { font-size: 14px; color: #666; margin-bottom: 40px; }
+    h2 { font-size: 18px; font-weight: 600; margin-top: 36px; margin-bottom: 12px; }
+    p { margin-bottom: 16px; color: #333; }
+    ul { margin: 0 0 16px 24px; }
+    li { margin-bottom: 8px; color: #333; }
+    a { color: #5c6bc0; }
+    .footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid #eee; font-size: 14px; color: #999; }
+  </style>
+</head>
+<body>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: May 2026</p>
+
+  <p>Kawari is a Chrome extension that helps you triage your Gmail inbox using AI. This policy explains what data is accessed, how it is used, and what is never stored.</p>
+
+  <h2>What data Kawari accesses</h2>
+  <p>When you click "Triage Inbox", Kawari reads a limited set of metadata from your most recent unread emails via the Gmail API:</p>
+  <ul>
+    <li>Sender name and email address</li>
+    <li>Email subject line</li>
+    <li>Email snippet (a short preview of the first few words)</li>
+  </ul>
+  <p>When you click "Generate Reply", Kawari additionally reads the body text of that specific email to generate a draft response.</p>
+
+  <h2>How your data is used</h2>
+  <p>Email metadata and body text are sent to a Cloudflare Worker, which forwards them to the Groq AI API to generate classifications and draft replies. This processing happens in real time — your email content is used only to produce the AI response for that session.</p>
+
+  <h2>What is never stored</h2>
+  <ul>
+    <li>Kawari does not store any email content, metadata, or your Gmail access token on any server.</li>
+    <li>No database, no logs, no analytics.</li>
+    <li>Email data processed by the Cloudflare Worker exists only for the duration of the request and is discarded immediately after.</li>
+  </ul>
+
+  <h2>Third-party services</h2>
+  <p>Kawari uses the following third-party services to function:</p>
+  <ul>
+    <li><strong>Google Gmail API</strong> — to read your email metadata and content with your permission. Governed by <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</li>
+    <li><strong>Cloudflare Workers</strong> — to route requests between the extension and the AI model. No data is persisted. Governed by <a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Cloudflare's Privacy Policy</a>.</li>
+    <li><strong>Groq AI</strong> — to classify emails and generate draft replies. Governed by <a href="https://groq.com/privacy-policy/" target="_blank">Groq's Privacy Policy</a>.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <p>Kawari requests the following Chrome permissions:</p>
+  <ul>
+    <li><strong>gmail.readonly</strong> — to read your inbox for triage</li>
+    <li><strong>gmail.compose</strong> — reserved for a future feature to open a pre-filled draft reply in Gmail directly</li>
+    <li><strong>identity</strong> — to authenticate securely with your Google account via OAuth</li>
+  </ul>
+
+  <h2>Data retention</h2>
+  <p>Kawari retains no user data. There is no account, no profile, and no persistent storage of any kind. Each triage session starts fresh.</p>
+
+  <h2>Children's privacy</h2>
+  <p>Kawari is not directed at children under 13. We do not knowingly collect any information from children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes materially, the updated version will be published at this URL with a new "last updated" date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this privacy policy? Email <a href="mailto:arianela2@gmail.com">arianela2@gmail.com</a>.</p>
+
+  <div class="footer">Kawari &mdash; AI inbox triage for Gmail</div>
+
+</body>
+</html>
